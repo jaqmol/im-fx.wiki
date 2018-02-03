@@ -1,6 +1,8 @@
 ```jsx
-<a className={ classAttrib('my-link', {
-               selected: isMyLinkSelected(route)
-             }) }
+<a className={
+    classAttrib('my-link', {
+      selected: isMyLinkSelected(route)
+    })
+  }
   ...
 ```
