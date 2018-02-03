@@ -20,7 +20,7 @@ StateTree.init({
 
 #### `StateTree.value(<keyPath>)`
 
-Returns the value @ `<keyPath>` in `main` state-tree instance. -> See instance method
+Returns the value @ `<keyPath>` in `main` state-tree instance. [-> See instance method](#statetreeinstancevaluekeypath)
 
 #### `StateTree.mutate(<keyPath>, <value>|<callback>)`
 
