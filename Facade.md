@@ -27,3 +27,10 @@ TodoList.propTypes = {
   selectedTodoItemKeyPath: PropTypes.string
 };
 ```
+
+##### Usage:
+
+```html
+<TodoList allTodoItemsKeyPath="allTodos"
+          selectedTodoItemKeyPath="selectedTodoItem"/>
+```
