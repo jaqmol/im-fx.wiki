@@ -19,11 +19,11 @@ All state is neatly centralised in a state tree. With IM-FX you initialise it wi
 
 ## Key-Paths
 
-Getting, mutating and observing collections in your state tree is done via key-paths. A sequence of property names connected by dots, similar to how you would access them in object oriented fashion.
+Getting, mutating and observing collections in your state tree is done via key-paths. A sequence of property names connected by dots, similar to how you would access them in object oriented fashion. [-> Key Paths](Key-Paths)
 
 ## Actions,
 
-are functions that mutate the state tree. In a redux-style structure you'd collect all actions in a file or under a directory "actions". In a components-style structure a component contains a file "actions".
+are functions that mutate the state tree. In a redux-style structure you'd collect all actions in a file or under a directory "actions". In a components-style structure a component contains a file "actions". [-> Actions](Actions)
 
 ## Immutability,
 
