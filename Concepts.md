@@ -17,6 +17,10 @@ IM-FX allows you to structure your project as you would with react-redux. Except
 All state is neatly centralised in a state tree. With IM-FX you initialise it with a JS object literal, that at the same time functions as a reminder for your state tree structure (in crass contrast to redux).
 [-> StateTree](StateTree)
 
+## Facade Components,
+
+are functional React components that directly bind to state tree values via key-paths. This bindings are read-only on purpose. To mutate state, actions are used. [-> Facade](Facade)
+
 ## Key-Paths
 
 Getting, mutating and observing collections in your state tree is done via key-paths. A sequence of property names connected by dots, similar to how you would access them in object oriented fashion. [-> Key Paths](Key-Paths)
@@ -28,7 +32,3 @@ are functions that mutate the state tree. In a redux-style structure you'd colle
 ## Immutability,
 
 helps with keeping your app's state consistent, greatly simplifies change observation. IM-FX uses [ImmutableJS](https://facebook.github.io/immutable-js/) collections for this purpose. Use the [DataModel](DataModel) base class for leaf node access.
-
-## Facade Components,
-
-are functional React components that directly bind to state tree values via key paths. This bindings are read-only on purpose. To mutate state, actions are used. [-> Facade](Facade)
