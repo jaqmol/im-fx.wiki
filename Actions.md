@@ -17,3 +17,5 @@ const updateTodo = updatedItem => StateTree.mutate('todos', todos => {
   });
 });
 ```
+
+Actions can be organised react-redux-style in a folder "actions" in your project structure and/or are part of a component.
