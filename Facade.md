@@ -3,7 +3,10 @@ IM-FS Facade Components
 
 # Static Methods
 
-#### `Facade.props(<keyPath-stateProps-mapping>)`
+#### `Facade.props(
+  <keyPath-stateProps-mapping>,
+  <React-component-function>
+)`
 
 Create a functional component that takes it's key-path-bindings from it's pro-types:
 
