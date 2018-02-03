@@ -20,6 +20,8 @@ StateTree.init({
 });
 ```
 
+## Concerning singularity of state trees 
+
 A single state tree per app is considered best practice. Thus the following static API is recommended.
 
 #### `StateTree.value(<keyPath>)`
