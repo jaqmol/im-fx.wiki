@@ -24,4 +24,4 @@ are functions that mutate the state tree. In a redux-style structure you'd colle
 
 ## Immutability,
 
-helps with keeping your app's state consistent, greatly simplifies change observation. IM-FX uses ImmutableJS collections for this purpose. Use the DataModel base class 
+helps with keeping your app's state consistent, greatly simplifies change observation. IM-FX uses ImmutableJS collections for this purpose. Use the DataModel base class for leaf node access.
