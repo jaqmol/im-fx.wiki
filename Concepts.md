@@ -1,5 +1,7 @@
 # Concepts
 
+If you're coming from React-Redux, it'll be easy to wrap your mind around IM-FX concepts.
+
 ## Axioms
 
 1. You don't want to mess around with component-local state, because it's hard to keep track of state-interdependencies.
