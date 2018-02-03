@@ -1,6 +1,6 @@
 ```javascript
-<a className={ classAttrib('mdl-navigation__link', {
-               'selected': route && (route.id === model.route)
+<a className={ classAttrib('my-link', {
+               'selected': myLinkIsSelected
              }) }
   ...
 ```
