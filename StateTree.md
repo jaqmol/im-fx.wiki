@@ -18,6 +18,8 @@ StateTree.init({
 });
 ```
 
+***
+
 #### `StateTree.value(<keyPath>)`
 
 Returns the value @ `<keyPath>` in `main` state-tree instance. [-> See instance method](#statetreeinstancevaluekeypath)
@@ -36,7 +38,9 @@ Return state-tree instance for `<name>`.
 
 #### `StateTree.NOT_FOUND`
 
-Return state-tree instance for `<name>`. Constant symbol returned in case value could not be found at a key-path.
+Constant symbol returned in case value could not be found at a key-path.
+
+***
 
 #### `<stateTreeInstance>.value(<keyPath>)`
 
