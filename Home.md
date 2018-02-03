@@ -1,4 +1,4 @@
-![IM-FX Icon](https://github.com/jaqmol/blob/im-fx/tree/master/accessory/icon.png)
+![IM-FX Icon](https://github.com/jaqmol/blob/im-fx/accessory/icon.png)
 
 # IM-FX
 
