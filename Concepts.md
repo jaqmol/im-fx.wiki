@@ -15,7 +15,7 @@ IM-FX allows you to structure your project as you would with react-redux. Except
 ## Immutable State Tree
 
 All state is neatly centralised in a state tree. With IM-FX you initialise it with a JS object literal, that at the same time functions as a reminder for your state tree structure (in crass contrast to redux).
-[Immutable State Tree](Immutable-State-Tree)
+[-> StateTree](StateTree)
 
 ## Key-Paths
 
