@@ -6,11 +6,11 @@ Actions are functions that mutate the StateTree or perform non-state-tree-relate
 import StateTree from 'im-fx/StateTree';
 import { List } from 'immutable';
 
-const loadTodos = url => StateTree.mutate('todos', () => {
+export const loadTodos = url => StateTree.mutate('todos', () => {
   return fetch(url).then(res => List.of(res.json()));
 });
 
-const updateTodo = updatedItem => StateTree.mutate('todos', todos => {
+export const updateTodo = updatedItem => StateTree.mutate('todos', todos => {
   return todos.map(aTodo => {
     if (aTodo.id === updatedItem.id) return updatedItem;
     return aTodo;
