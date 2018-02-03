@@ -10,7 +10,7 @@ If you're coming from React-Redux, it'll be easy to wrap your mind around IM-FX 
 
 ## How does it compare?
 
-IM-FX allows you to structure your project as you would with react-redux. Except for the reducers, they're obsolete, also the purpose of actions is slightly changed (state-mutation). If you prefer a classic component structure, you're free to do so as well.
+IM-FX is comparable to react-redux. Except without the reducers, container components and the cumbersome project structure. With IM-FX the purpose of actions is changed, they're for state-mutation, which can easily be async. IM-FX gives you freedom in how you want to organise your project. A classic component structure is as feasible as a react-redux project structure.
 
 ## Immutable State Tree
 
