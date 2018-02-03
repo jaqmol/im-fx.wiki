@@ -20,7 +20,7 @@
 - `birds` -> `chordata.vertebrata.birds`
 - `mammals` -> `chordata.vertebrata.mammals`
 
-#### Expressed in JS
+#### Code example
 
 ```javascript
 StateTree.init({
