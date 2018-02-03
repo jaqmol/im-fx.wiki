@@ -27,8 +27,8 @@ are functions that mutate the state tree. In a redux-style structure you'd colle
 
 ## Immutability,
 
-helps with keeping your app's state consistent, greatly simplifies change observation. IM-FX uses [ImmutableJS](https://facebook.github.io/immutable-js/) collections for this purpose. Use the DataModel base class for leaf node access.
+helps with keeping your app's state consistent, greatly simplifies change observation. IM-FX uses [ImmutableJS](https://facebook.github.io/immutable-js/) collections for this purpose. Use the [DataModel](Data-Models) base class for leaf node access.
 
 ## Facade Components,
 
-are functional React components that directly bind to state tree values via key paths. This bindings are read-only on purpose. To mutate state, actions are used.
+are functional React components that directly bind to state tree values via key paths. This bindings are read-only on purpose. To mutate state, actions are used. [Facade Components](Facade-Components)
