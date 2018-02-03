@@ -28,10 +28,9 @@ TodoList.propTypes = {
 };
 ```
 
-##### Usage:
+##### Actual state tree binding happens when comp is used:
 
 ```html
-<TodoList allTodoItemsKeyPath="user.data.todos" // Actual state-tree-binding
+<TodoList allTodoItemsKeyPath="user.data.todos"
           selectedTodoItemKeyPath="user.selection"/>
 ```
-
