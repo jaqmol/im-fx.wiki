@@ -1,5 +1,4 @@
-IM-FS Facade Components
------------------------
+Create Facade Higher Order Components
 
 #### `Facade.props(<mapping>, <component-func>)`
 
