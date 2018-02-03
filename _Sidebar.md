@@ -1,5 +1,4 @@
-# Intro
-  [IM-FX](IM-FX)
+# [Intro](IM-FX)
 
 # Basics
   [Concepts](Concepts)
