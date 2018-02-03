@@ -2,6 +2,7 @@
 
 # Basics
 - [Concepts](Concepts)
+- [Key Paths](Key-Paths)
 - [Actions](Actions)
 - [Full Async](Full-Async)
 
