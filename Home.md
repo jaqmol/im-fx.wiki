@@ -2,7 +2,7 @@
 
 # Immutable FX
 
-Immutable functional reactive programming micro-extension covering:
+Immutable functional reactive programming micro-extension to React, covering:
 
 - A real single immutable state tree
 - Pure functional reactive components
