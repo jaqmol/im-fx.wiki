@@ -19,3 +19,5 @@ export const updateTodo = updatedItem => StateTree.mutate('todos', todos => {
 ```
 
 Actions can be organised react-redux-style in a folder "actions" in your project structure and/or are part of a component.
+
+Actions can be asynchronous if the a mutation callback is used and the return value is a Promise or other thenable.
