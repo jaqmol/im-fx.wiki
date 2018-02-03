@@ -4,8 +4,9 @@ IM-FX is built with async in mind. Actions that mutate state can return Promises
 
 ```javascript
 import StateTree from 'im-fx/StateTree';
+import { List } from 'immutable';
 
 const loadTodos = url => StateTree.mutate('todos', () => {
-  return fetch(url).then(res => res.json());
+  return fetch(url).then(res => List.of(res.json()));
 });
 ```
