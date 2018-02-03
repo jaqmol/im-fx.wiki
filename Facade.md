@@ -5,7 +5,13 @@ IM-FS Facade Components
 
 #### `Facade.props(<mapping>, <component-func>)`
 
-Create a functional component that takes it's key-path-bindings from it's pro-types:
+Create a functional component that takes it's key-path-bindings from it's prop.
+
+- `<mapping>`
+A JS object mapping the prop-types to state variable names. Facade will take the value of the props (must be a key-path string), observe the key-path for changes (in state-tree) and render the component if so, providing the values under the variable names specified to the `<component-func>`.
+
+- `<component-func>`
+[A functional React component,](https://reactjs.org/docs/components-and-props.html) precisely the (anonymous) rendering function.
 
 ```javascript
 import React from 'react';
@@ -34,9 +40,3 @@ TodoList.propTypes = {
 <TodoList allTodoItemsKeyPath="user.data.todos"
           selectedTodoItemKeyPath="user.selection"/>
 ```
-
-- `<mapping>`
-A JS object mapping the prop-types to state variable names. Facade will take the value of the props (must be a key-path string), observe the key-path for changes (in state-tree) and render the component if so, providing the values under the variable names specified to the `<component-func>`.
-
-- `<component-func>`
-[A functional React component,](https://reactjs.org/docs/components-and-props.html) precisely the (anonymous) rendering function.
