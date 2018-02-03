@@ -1,5 +1,4 @@
 Immutable State Tree
---------------------
 
 # Static Methods
 
