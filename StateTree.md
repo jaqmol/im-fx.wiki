@@ -7,6 +7,8 @@ Initialis a state tree. The `<name>` argument is optional. If omitted the `main`
 
 #### `StateTree.value(<keyPath>)`
 
+Returns the value found @ `<keyPath>`.
+
 #### `StateTree.mutate(<keyPath>, <value>|<callback>)`
 
 #### `StateTree.observe(<keyPath>, <callback>)`
