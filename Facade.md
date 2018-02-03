@@ -1,8 +1,6 @@
 IM-FS Facade Components
 -----------------------
 
-# Static Methods
-
 #### `Facade.props(<mapping>, <component-func>)`
 
 Create a functional component that takes it's key-path-bindings from it's prop.
@@ -39,4 +37,29 @@ TodoList.propTypes = {
 ```html
 <TodoList allTodoItemsKeyPath="user.data.todos"
           selectedTodoItemKeyPath="user.selection"/>
+```
+
+#### `Facade.state(<mapping>, <component-func>)`
+
+Create a functional component that is directly bound to the key-paths defined in the mapping.
+
+- `<mapping>`
+A JS object mapping the key-paths to be observed for changes and render the component if so, providing the values under the variable names specified to the `<component-func>`.
+
+- `<component-func>`
+[A functional React component,](https://reactjs.org/docs/components-and-props.html) precisely the (anonymous) rendering function.
+
+```javascript
+import React from 'react';
+import Facade from 'im-fx/Facade';
+
+export default const Layout = Facade.state({
+    'app.route': 'route'
+  },
+  ({ route }) => (
+    <main>
+      ...
+    </main>
+  )
+);
 ```
