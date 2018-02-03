@@ -1,4 +1,4 @@
-# [IM-FX](IM-FX)
+# [IM-FX](Home)
 
 # Basics
 - [Concepts](Concepts)
