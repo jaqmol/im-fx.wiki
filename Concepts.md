@@ -14,7 +14,7 @@ IM-FX is comparable to react-redux. Except without the reducers, cumbersome cont
 
 ## Immutable State Tree
 
-All state is neatly centralised in a state tree. With IM-FX you initialise it with a JS object literal, that at the same time functions as a reminder for your state tree structure (in crass contrast to redux).
+All state is neatly centralised in an immutable state tree (based on ImmutableJS). With IM-FX you initialise it with a JS object literal, that at the same time functions as a reminder for the state tree structure you choose (in crass contrast to redux).
 [-> StateTree](StateTree)
 
 ## Facade Components,
