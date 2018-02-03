@@ -3,19 +3,25 @@
 ## Axioms
 
 1. You don't want to mess around with component-local state, because it's hard to keep track of state-interdependencies.
-2. You want to program in a functional style because it forces you in decomposing your requirements in a manageable way.
-3. You want your results to be robust, cheap to maintain, easy extend and understand.
+2. You want to program in functional style because it forces you to decompose your requirements in a manageable way.
+3. You want your results to be robust, cheap to maintain, easy to extend and understand.
+
+## How does it compare?
 
 IM-FX allows you to structure your project as you would with react-redux. Except for the reducers, they're obsolete. If you prefer a classic component structure, you're free to do so as well.
 
 ## Immutable State Tree
 
-Because you don't want to mess around with component-local state, all state is neatly centralised in a state tree. With IM-FX you initialise it with a JS object literal, that at the same time functions as a reminder of your state tree structure (in crass contrast to redux).
+All state is neatly centralised in a state tree. With IM-FX you initialise it with a JS object literal, that at the same time functions as a reminder for your state tree structure (in crass contrast to redux).
 
 ## Key-Paths
 
-Getting, mutating and observing objects and collections in your state tree is done via key-paths. A sequence of property names connected by dots, similar to how you would access them 
+Getting, mutating and observing collections in your state tree is done via key-paths. A sequence of property names connected by dots, similar to how you would access them in object oriented fashion.
 
 ## Actions,
 
 are functions that mutate the state tree. In a redux-style structure you'd collect all actions in a file or under a directory "actions". In a components-style structure a component contains a file "actions".
+
+## Immutability,
+
+helps with keeping your app's state consistent, greatly simplifies change observation. IM-FX uses ImmutableJS collections for this purpose. Use the DataModel base class 
