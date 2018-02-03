@@ -20,6 +20,8 @@ StateTree.init({
 });
 ```
 
+A single state tree per app is considered best practice. Thus the following static API is recommended.
+
 #### `StateTree.value(<keyPath>)`
 
 Returns the value @ `<keyPath>` in `main` state-tree instance. [-> See instance method](#statetreeinstancevaluekeypath)
@@ -41,6 +43,8 @@ Return state-tree instance for `<name>`.
 Constant symbol returned in case value could not be found at a key-path.
 
 ### Instance Methods
+
+Though a single state tree per app is considered best practice, there might be requirements with other necessities.
 
 #### `<stateTreeInstance>.value(<keyPath>)`
 
