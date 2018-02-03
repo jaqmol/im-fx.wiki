@@ -24,11 +24,11 @@ Returns the value @ `<keyPath>` in `main` state-tree instance. [-> See instance 
 
 #### `StateTree.mutate(<keyPath>, <value>|<callback>)`
 
-Mutates the value @ `<keyPath>` in `main` state-tree instance. -> See instance method
+Mutates the value @ `<keyPath>` in `main` state-tree instance. [-> See instance method](#statetreeinstancemutatekeypath-valuecallback)
 
 #### `StateTree.observe(<keyPath>, <callback>)`
 
-Observe value @ `<keyPath>` for changes in `main` state-tree instance. -> See instance method
+Observe value @ `<keyPath>` for changes in `main` state-tree instance. [-> See instance method](#statetreeinstanceobservekeypath-callback)
 
 #### `StateTree.get(<name>)`
 
