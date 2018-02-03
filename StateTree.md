@@ -1,6 +1,8 @@
 IM-FS Immutable State Tree
 --------------------------
 
+### Static Methods
+
 #### `StateTree.init([<name>,] <initObject>)`
 
 Initialis a state tree. The `<name>` argument is optional. If omitted the `main` state-tree instance is initialised. The `<initObject>` must be a JavaScript object literal. Internally state-tree keeps an ImmutableJS map.
@@ -17,8 +19,6 @@ StateTree.init({
   }
 });
 ```
-
-***
 
 #### `StateTree.value(<keyPath>)`
 
@@ -40,7 +40,7 @@ Return state-tree instance for `<name>`.
 
 Constant symbol returned in case value could not be found at a key-path.
 
-***
+### Instance Methods
 
 #### `<stateTreeInstance>.value(<keyPath>)`
 
