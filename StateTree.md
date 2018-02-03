@@ -1,5 +1,5 @@
-IM-FS Immutable State Tree
---------------------------
+Immutable State Tree
+--------------------
 
 # Static Methods
 
