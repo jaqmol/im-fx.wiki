@@ -1,9 +1,12 @@
-# [Intro](IM-FX)
+# [IM-FX](IM-FX)
 
 # Basics
-  [Concepts](Concepts)
-  [Actions](Actions)
-  [Recipes](Recipes)
+## [Concepts](Concepts)
+## [Actions](Actions)
+## [Full Async](Full-Async)
 
 # API
-[Concepts](Concepts)
+## [StateTree](StateTree)
+## [DataModel](DataModel)
+## [Facade](Facade)
+## [classAttrib](classAttrib)
