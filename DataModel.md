@@ -1,5 +1,3 @@
-# Data Models
-
 In order to streamline usage of immutable state data, leaf nodes should be expressed as data models, not as (ImmutableJS) maps.
 
 ```javascript
