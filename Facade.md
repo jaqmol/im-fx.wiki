@@ -31,6 +31,6 @@ TodoList.propTypes = {
 ##### Usage:
 
 ```html
-<TodoList allTodoItemsKeyPath="allTodos"
-          selectedTodoItemKeyPath="selectedTodoItem"/>
+<TodoList allTodoItemsKeyPath="user.data.todos"
+          selectedTodoItemKeyPath="user.selection"/>
 ```
