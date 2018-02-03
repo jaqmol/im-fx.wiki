@@ -2,7 +2,12 @@ In order to streamline usage of immutable state data, leaf nodes should be expre
 
 ```javascript
 import DataModel from 'im-fx/DataModel';
-export const TodoItem = DataModel('text', 'isCompleted', 'creationData', 'dueDate');
+export const TodoItem = DataModel(
+  'text',
+  'isCompleted',
+  'creationData',
+  'dueDate'
+);
 
 // Instantiation
 const todo = new TodoItem({
