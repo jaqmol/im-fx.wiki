@@ -31,7 +31,7 @@ TodoList.propTypes = {
 ##### Usage:
 
 ```html
-<TodoList allTodoItemsKeyPath="user.data.todos" <!-- Actual state-tree-binding -->
+<TodoList allTodoItemsKeyPath="user.data.todos" // Actual state-tree-binding
           selectedTodoItemKeyPath="user.selection"/>
 ```
 
