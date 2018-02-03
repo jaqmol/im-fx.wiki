@@ -27,7 +27,3 @@ is concise, centralised, expressive and clean. On purpose, IM-FX routing is not 
 - React
 - ReactScripts
 - RouteParser
-
-## If you like what you read
-
-Check it out and [read on in the wiki.](https://github.com/jaqmol/im-fx/wiki)
