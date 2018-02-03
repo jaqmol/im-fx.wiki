@@ -5,22 +5,66 @@ IM-FS Immutable State Tree
 
 Initialis a state tree. The `<name>` argument is optional. If omitted the `main` state-tree instance is initialised. The `<initObject>` must be a JavaScript object literal. Internally state-tree keeps an ImmutableJS map.
 
+```javascript
+StateTree.init({
+  chordata: {
+    vertebrata: {
+      amphibians: [/* ... */],
+      reptiles: [/* ... */],
+      birds: [/* ... */],
+      mammals: [/* ... */]
+    }
+  }
+});
+```
+
 #### `StateTree.value(<keyPath>)`
 
-Returns the value found @ `<keyPath>`.
+Returns the value @ `<keyPath>` in `main` state-tree instance. -> See instance method
 
 #### `StateTree.mutate(<keyPath>, <value>|<callback>)`
 
-Mutates the value found @ `<keyPath>`. Use `<value>` for direct mutation. Use `<callback>` for in-place selective mapping, reduction or async mutation.
+Mutates the value @ `<keyPath>` in `main` state-tree instance. -> See instance method
 
 #### `StateTree.observe(<keyPath>, <callback>)`
 
+Observe value @ `<keyPath>` for changes in `main` state-tree instance. -> See instance method
+
 #### `StateTree.get(<name>)`
+
+Return state-tree instance for `<name>`.
 
 #### `StateTree.NOT_FOUND`
 
+Return state-tree instance for `<name>`. Constant symbol returned in case value could not be found at a key-path.
+
 #### `<stateTreeInstance>.value(<keyPath>)`
+
+Returns the value found @ `<keyPath>`.
+
+```javascript
+const currentMammelsList = StateTree.value('chordata.vertebrata.mammals');
+```
 
 #### `<stateTreeInstance>.mutate(<keyPath>, <value>|<callback>)`
 
+Mutates the value @ `<keyPath>`. Use `<value>` for direct mutation. Use `<callback>` for in-place selective mapping, reduction or async mutation.
+
+```javascript
+const newReptilesList = [/* ... */];
+StateTree.mutate('chordata.vertebrata.reptiles', newReptilesList);
+
+StateTree.mutate('chordata.vertebrata.birds', currentBirdsList => {
+  return currentBirdsList.map(/* ... */);
+});
+```
+
 #### `<stateTreeInstance>.observe(<keyPath>, <callback>)`
+
+Observe value @ `<keyPath>` for changes.
+
+```javascript
+StateTree.observe('chordata.vertebrata.amphibians', amphibians => {
+  // do something with <amphibians>
+});
+```
