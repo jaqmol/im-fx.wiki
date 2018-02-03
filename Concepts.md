@@ -31,4 +31,4 @@ helps with keeping your app's state consistent, greatly simplifies change observ
 
 ## Facade Components,
 
-are functional React components that directly bind to state tree values via key paths. This bindings are read-only on purpose. To mutate state, actions are used. [Facade Components](Facade-Components)
+are functional React components that directly bind to state tree values via key paths. This bindings are read-only on purpose. To mutate state, actions are used. [-> Facade](Facade)
