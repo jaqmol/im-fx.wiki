@@ -1,14 +1,16 @@
 Create Facade Higher Order Components
 
-#### `classAttrib(<mapping>, <component-func>)`
+#### `classAttrib([<default-classes>,] <mapping>)`
 
-Create a functional component that takes it's key-path-bindings from it's prop.
+Create a className string from an optional `<default-classes>` string (like a prefix) and a mapping object, from which every key (string) will be appended as long as it's value evaluates to true.
+
+- `<default-classes>`
+An optional string containing all classes that need to always be part of the className attribute.
 
 - `<mapping>`
-A JS object mapping the prop-types to state variable names. Facade will take the value of the props (must be a key-path string), observe the key-path for changes (in state-tree) and render the component if so, providing the values under the variable names specified to the `<component-func>`.
+A JS object literal mapping class-name (keys) to values. All class-names (keys) which's values evaluate to true during a point in time will be appended to the attribute specified.
 
-- `<component-func>`
-[A functional React component,](https://reactjs.org/docs/components-and-props.html) precisely the (anonymous) rendering function.
+##### Example
 
 ```jsx
 import classAttrib from 'im-fx/classAttrib';
