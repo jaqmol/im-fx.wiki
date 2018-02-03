@@ -1,4 +1,5 @@
-## IM-FS Immutable State Tree
+IM-FS Immutable State Tree
+***
 
 #### `StateTree.init([<name>,] <initObject>)`
 
