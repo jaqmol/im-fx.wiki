@@ -1,4 +1,4 @@
-Consider the following state tree:
+#### Considering the following state tree:
 
 ```javascript
 {
@@ -12,3 +12,10 @@ Consider the following state tree:
   }
 }
 ```
+
+#### The key-paths are as follows:
+
+- `amphibians` -> `chordata.vertebrata.amphibians`
+- `reptiles ` -> `chordata.vertebrata.reptiles`
+- `birds` -> `chordata.vertebrata.birds`
+- `mammals` -> `chordata.vertebrata.mammals`
