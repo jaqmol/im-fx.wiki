@@ -2,7 +2,7 @@
 
 # Immutable FX
 
-The fulcrum is to be as minimal an extension to React as possible, while covering all the aspects needed to become fully functional, in the sense of functional programming and functional requirements to write full-featured apps. Thus *Immutable Functional Reactive Programming Micro-Extension to React,* covers:
+The fulcrum is to be as minimal an extension to React as possible, while covering all the aspects needed to become fully functional, in the sense of functional programming and functional requirements to write full-featured apps. Thus *Immutable Functional Reactive Programming Micro-Extension to React,* covering:
 
 - A real immutable state tree
 - Pure functional reactive components
