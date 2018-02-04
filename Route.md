@@ -1,6 +1,6 @@
 This routing implementation does NOT use the history API (as to it's questionable implications on user-privacy - additionally front-end-routing must not be over-engineered). Instead `location.hash` is used, thus the browsing history stays the browser's business and `Route` implementation can be as simple as possible.
 
-## Creating Routes
+# Creating and using routes
 
 #### `Route.init([<state-tree-name>,] <keyPath>)`
 
@@ -46,4 +46,14 @@ Returns a client-side route link (string). The `<identifier>` must refer to a li
 location.hash = Route.link('edit', { todoId: /* some togo's ID */ });
 ```
 
+# Binding to routes / observing route changes
+
+The `<keyPath` used in `Route.init(<keyPath>)` will be updated on route-changes. The value will be a `<RouteState>` instance:
+
+```javascript
+class RouteState {
+  id: <IdentifierString>
+  params: <RouteParams>
+}
+```
 
