@@ -4,7 +4,7 @@
 
 Immutable functional reactive programming micro-extension to React, covering:
 
-- A real single immutable state tree
+- A real immutable state tree
 - Pure functional reactive components
 - Built with async in mind
 - Concepts to reduce LOCs in real world apps
