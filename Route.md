@@ -19,4 +19,27 @@ TodoRoute('/edit/:todoId', 'edit');
 
 #### `SpecificRoute(<description>, <identifier>)`
 
-Create a routing endpoint. The `<description>` pattern describes how you want your route to look like and which parameters it should take. [See RouteParser for syntax-documentation.](https://www.npmjs.com/package/route-parser#what-can-i-use-in-my-routes)
+Create a routing endpoint. Both `<description>` and `<identifier>` are mandatory.
+
+The `<description>` pattern describes how you want your route to look like and which parameters it should take. [See RouteParser for syntax-documentation.](https://www.npmjs.com/package/route-parser#what-can-i-use-in-my-routes)
+
+The `<identifier>` is the route's reference name.
+
+##### Example
+
+```javascript
+TodoRoute('/edit/:todoId', 'edit');
+```
+
+#### `Route.link(<identifier>, <params>)`
+
+Returns a client-side route link (string). The `<identifier>` must refer to a link that was previously created with `<SpecificRoute(...)>`. The `<params>` argument is a JS object literal mapping route-parameters to values.
+
+##### Example
+
+```javascript
+const linkString = Route.link('edit', { todoId: /* some togo's ID */ });
+```
+
+
+
