@@ -58,3 +58,7 @@ class RouteState {
 ```
 
 `<id>` is the `<identifier>` provided to the `SpecificRoute(...)`. `<params>` is a JS object literal mapping parameter-names to values.
+
+To have a [Facade](Facade) component re-rendered on route-change, bind it to the state-tree `<keyPath>` specified in `Route.init(<keyPath>)`.
+
+Observe route-changes for other purposes with [`StateTree.observe(...)`](StateTree).
