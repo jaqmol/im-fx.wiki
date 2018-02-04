@@ -1,4 +1,4 @@
-This routing implementation does NOT use the history API (as to it's questionable implications on user-privacy - additionally front-end-routing must not be over-engineered). Instead `location.hash` is used, thus the browsing history stays the browser's business and `Route` implementation can be as simple as possible.
+This routing implementation does NOT use the history API (1. as to it's questionable implications on user-privacy, 2. no need to over-engineer front-end-routing). Instead `location.hash` is used, thus the browsing history stays the browser's business and `Route` implementation can be as simple as possible.
 
 # Creating and using routes
 
