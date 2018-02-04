@@ -57,3 +57,4 @@ class RouteState {
 }
 ```
 
+`<id>` is the `<identifier>` provided to the `SpecificRoute(...)`. `<params>` is a JS object literal mapping parameter-names to values.
