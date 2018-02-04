@@ -2,7 +2,7 @@ Routing
 
 #### `Route.init([<state-tree-name>,] <keyPath>)`
 
-Initialise and returns a `<SpecificRoute>` for your app. The `<state-tree-name>` argument is optional. If omitted the `main` state-tree instance is used. The `<keyPath>` argument is mandatory. It points to the where the route will be stored in the state-tree.
+Initialise and returns a `<SpecificRoute>` for your app. The `<state-tree-name>` argument is optional. If omitted the `main` state-tree instance is used. The `<keyPath>` argument is mandatory. It points to where the route will be stored in the state-tree.
 
 ##### Example
 
