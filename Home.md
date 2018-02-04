@@ -11,7 +11,7 @@ Immutable functional reactive programming micro-extension to React, covering:
 
 ## Immutable State Tree,
 
-based on ImmutableJS and the concept of key-path-observation. Compared to react-redux, greatly reduces LOCs for passing around action handlers, as well as reducers.
+based on ImmutableJS and the concept of key-path-observation. Compared to react-redux, greatly reduces LOCs for passing around action handlers and renders reducers obsolete.
 
 ## Facade,
 
