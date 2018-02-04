@@ -61,4 +61,4 @@ class RouteState {
 
 To have a [Facade](Facade) component re-rendered on route-change, bind it to the state-tree `<keyPath>` specified in `Route.init(<keyPath>)`.
 
-Observe route-changes for other purposes with [`StateTree.observe(...)`](StateTree).
+Observe route-changes for other purposes with [`StateTree.observe(...)`](StateTree#statetreeobservekeypath-callback).
