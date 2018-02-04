@@ -1,6 +1,4 @@
-# Concepts
-
-If you're coming from React-Redux, it'll be easy to wrap your mind around IM-FX concepts.
+If you're coming from React-Redux, it'll be easy to wrap your mind around IM-FX concepts. IM-FX's fulcrum is to as minimal an extension to React as possible, while covering all the aspects needed to become fully functional, in the sense of functional programming and functional requirements to write full-featured apps.
 
 ## Axioms
 
