@@ -1,4 +1,4 @@
-This routing implementation does not use the history API as to it's questionable implications on user-privacy. Additionally front-end-routing is not supposed to be an over-engineered problem.
+This routing implementation does NOT use the history API (as to it's questionable implications on user-privacy - additionally front-end-routing must not be over-engineered). Instead `location.hash` is used, thus the browsing history stays the browser's business.
 
 #### `Route.init([<state-tree-name>,] <keyPath>)`
 
