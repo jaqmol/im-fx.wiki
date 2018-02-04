@@ -37,9 +37,11 @@ Returns a client-side route link (string). The `<identifier>` must refer to a li
 
 ##### Example
 
-```javascript
-const linkString = Route.link('edit', { todoId: /* some togo's ID */ });
-```
+```jsx
+<a href={ Route.link('edit', { todoId: /* some togo's ID */ }) }>Edit Todo</a>
 
+// Or navigate to the link immediately via JS:
+location.hash = Route.link('edit', { todoId: /* some togo's ID */ });
+```
 
 
