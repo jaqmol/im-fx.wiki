@@ -1,4 +1,4 @@
-Routing
+This routing implementation does not use the history API as to it's questionable implications on user-privacy. Additionally front-end-routing is not supposed to be an over-engineered problem.
 
 #### `Route.init([<state-tree-name>,] <keyPath>)`
 
@@ -43,5 +43,4 @@ Returns a client-side route link (string). The `<identifier>` must refer to a li
 // Or navigate to the link immediately via JS:
 location.hash = Route.link('edit', { todoId: /* some togo's ID */ });
 ```
-
 
