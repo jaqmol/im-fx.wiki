@@ -1,5 +1,3 @@
-# Actions
-
 Actions are functions that mutate the StateTree or perform non-state-tree-related operations.
 
 ```javascript
